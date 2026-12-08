@@ -1,0 +1,39 @@
+{
+  "pages": {
+    "en": {
+      "Alle Veranstaltungen sind vorbei — Zeit für die Auswertung.": "All events are over — time for the evaluation.",
+      "Alle {0} anzeigen": "Show all {0}",
+      "Als Nächstes: {0} — noch {1} freie Plätze insgesamt.": "Next up: {0} — {1} free spots in total.",
+      "Anmeldelink": "Registration link",
+      "Anmeldung erfassen": "Add registration",
+      "Anzeigen": "View",
+      "Fast ausgebucht": "Almost full",
+      "Für alle kommenden Veranstaltungen gibt es schon Anmeldungen.": "All upcoming events already have registrations.",
+      "Heute: {0} — {1} Personen angemeldet.": "Today: {0} — {1} people registered.",
+      "Keine Anmeldung": "No registration",
+      "Keine Veranstaltung passt zu diesem Filter.": "No event matches this filter.",
+      "Keine kommenden Veranstaltungen.": "No upcoming events.",
+      "Lege die erste Veranstaltung der Kulturtage an.": "Create the first Kulturtage event.",
+      "Links für Newsletter und Aushang": "Links for newsletter and poster",
+      "Noch ohne Anmeldung": "No registrations yet",
+      "Noch ohne Programmpunkte": "No program items yet",
+      "Nächste 3 Tage": "Next 3 days",
+      "Ohne Programmpunkte": "No program items",
+      "Plätze belegt": "Spots taken",
+      "Programmpunkte pro Tag": "Program items per day",
+      "Programmübersicht": "Program overview",
+      "QR-Code zur Anmeldung": "QR code for registration",
+      "QR-Code zur Programmübersicht": "QR code for program overview",
+      "Schließen": "Close",
+      "Tag": "Day",
+      "Veranstaltung anlegen": "Create event",
+      "Veranstaltung suchen": "Search event",
+      "Weniger anzeigen": "Show less",
+      "ausgebucht": "fully booked",
+      "ist ausgebucht.": "is fully booked.",
+      "ist fast ausgebucht — wenige Plätze frei.": "is almost fully booked — few spots left.",
+      "{0} Plätze frei": "{0} spots free"
+    }
+  },
+  "v": 1
+}

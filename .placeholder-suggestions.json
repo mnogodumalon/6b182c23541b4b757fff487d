@@ -1,0 +1,32 @@
+{
+  "SpielorteDialog.tsx": {
+    "bezeichnung": "z. B. Stadttheater",
+    "strasse": "z. B. Hauptstraße",
+    "hausnummer": "z. B. 12a",
+    "postleitzahl": "z. B. 80331",
+    "stadt": "z. B. München",
+    "beschreibung": "Was zeichnet den Ort aus?"
+  },
+  "VeranstaltungenDialog.tsx": {
+    "titel": "z. B. Jazz im Stadtpark",
+    "datum": "Wann findet es statt?",
+    "beschreibung": "Was erwartet die Gäste?",
+    "veranstalter": "z. B. Kulturamt Stadt",
+    "maximale_plaetze": "z. B. 120"
+  },
+  "ProgrammpunkteDialog.tsx": {
+    "veranstaltung": "Welche Veranstaltung?",
+    "beginn": "Wann beginnt der Programmpunkt?",
+    "titel": "z. B. Eröffnungskonzert",
+    "spielort": "Welcher Spielort?",
+    "beschreibung": "Worum geht es im Programmpunkt?"
+  },
+  "AnmeldungenDialog.tsx": {
+    "veranstaltung": "Welche Veranstaltung?",
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Müller",
+    "email": "z. B. anna.mueller@beispiel.de",
+    "anzahl_personen": "z. B. 2",
+    "bemerkung": "Wünsche oder Hinweise"
+  }
+}
